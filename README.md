@@ -1,41 +1,39 @@
 # PTTR Forge
 
-Level editor, launcher and gameplay modifiers for **Paint the Town Red**.
+Tools and **A Really Cool Mod Pack** for **Paint the Town Red**, by **PDG_Geezer**.
 
-## A Really Cool Mod Pack
+## New weapons — and a way to put them in your maps
 
-Add gameplay, visual styles, cubist weather and water effects to PTTR. The collection includes Football, RPG, Oil Lamps and VHS time freeze, plus swimming, Beach Ball, Sharks and mouse-wheel weapon switching.
+Chainsaw, Flamethrower, Pulse Rifle, Ray Gun, Candy Cane, an oversized Hero Bat/baseballs and head weapons join the combat collection. Mines, Doom Barrels, Powder Kegs, Mega TNT and deployable traps add new ways to build encounters.
 
-If a Steam Workshop map lists **A Really Cool Mod Pack** as a requirement, you're in the right place.
+The **substitution catalogue** lets map makers place current mod-pack objects from the **official PTTR editor**. A small transparent cube and its Texture Scale X/Y assignment become the chosen weapon, supply or prop when the level plays. Ships, boats, Willow Tree, Disco Floor and dedicated blue water surfaces have documented entries too.
 
-### Get the Mod Pack
+**[Download the Mod Pack](https://github.com/PDGGeezer/PTTR-Forge/releases)** · **[Weapons and mods](docs/Mod-Pack.md)** · **[Substitution tutorial](docs/Map-Maker-Substitutions.md)** · **[Full features and controls](docs/Features.md)** · **[Cumulative release notes](docs/Release-Notes.md)**
 
-1. Open **Releases** on this GitHub page. Choose the latest Mod Pack, or the version the map maker recommends.
-2. Download the complete Mod Pack ZIP, extract it and run **A Really Cool Mod Manager.exe**. Follow the included README.
-3. Select the features you want and use **Apply all and Launch PTTR**, or apply changes and launch through Steam.
-4. Subscribe to the Workshop map and select the modifiers its author recommends in PTTR.
+## Get playing
 
-The Workshop supplies the level. The Mod Pack supplies the extra behaviour while it runs. Each release includes installation instructions, a complete modifier guide and a changelog.
+1. Download the complete release ZIP, extract it into a fresh folder and keep the supplied files together.
+2. Run **A Really Cool Mod Manager.exe**, check the game folder, choose availability and apply changes.
+3. Launch PTTR and select the active effects in its modifier tabs. A Workshop map may specify the pack version and required effects.
 
-### Explore the full pack
+The Mod Pack is a compiled Windows download. **Forge Editor and Python are not required.** Read the release README for supported game files and feature-specific mode limits. Multiplayer stays vanilla; this pack does not add VR/Arena support.
 
-Read **[Features and Controls](FEATURES.md)** for the complete collection, including capabilities introduced in earlier packs such as the 0.29.6 test release. Release notes describe the changes in each update.
+## For map makers
 
-- **Weapons and combat:** weapon slots, Sniper Elite and cinematic headshots, weapon durability options, enemy behaviour modifiers, bosses and Plant a Bomb.
-- **Movement and navigation:** third person, Free Flight, No Clip, Mini Map, fog of war and damage bars.
-- **Weather and environments:** rain, snow, storms, cubist skies, grass, autumn ground, moss and ivy.
-- **Visual styles:** enhanced lighting, contact shadows, tile relief, reflections, glass, Brick World, Matchstick World, Cardboard World, Cel Shader and black-and-white presentation.
-- **Expanded gameplay:** Football, RPG, Oil Lamps, grenades, swimming and diving, Beach Ball, Sharks and VHS time freeze.
-- **Optional support modules:** faster loading, Balanced Optimisation and compatible official modifiers in User Levels and Beneath.
+Start with the [illustrated substitution tutorial](docs/Map-Maker-Substitutions.md), [assignment workbook](docs/map-maker/PTTR_Map_Maker_Object_Registry.xlsx) and [self-contained HTML guide](docs/map-maker/PTTR_Map_Maker_Object_Guide.html). The manager includes a searchable assignment viewer. Only Available pairs spawn; ordinary cubes and targeted water have different recipes.
 
-The Mod Pack is a compiled Windows download and works independently of Forge. See the release README for the supported PTTR build and single-player mode limits. Multiplayer stays vanilla.
+See the release assets for the separate [**Pirate Harbour example ZIP**](docs/Pirate-Harbour.md), intended for play and official-editor browsing alongside the guide. Native scenery forms the surroundings; mod-pack markers demonstrate the catalogue. Include your tested pack version and requirements in your Workshop description.
 
-### For map makers
+## Atmosphere and performance
 
-If your map relies on a modifier, name it in the Workshop description and include the **Mod Pack version you tested**. That gives players a clear way to check what they need before loading the level.
+Local candidate **0.67.3** includes Grass and Bump Mapping while Texturize is active, without overwriting their saved manual selections. Enhanced Lighting and Enhanced Shadows remain separate High-quality choices. Wood/cobblestone finishes and outdoor grass coverage are updated for final testing. Broader recognition remains unfinished; Pirate Cove water shares the Public reflection treatment, with precise GPU cost unmeasured. No published release is implied.
+
+Texturize, separate lighting and shadow choices, cubist skies, weather, grass and water can transform a suitable scene. Texturize can misclassify surfaces and is demanding on complex maps. **Balanced Optimisation** reduces verified idle work and can replace suitable flat artwork with matching textures; gains are map-dependent. Mega TNT and complex lighting can still stall.
+
+## Automatic updates: rollout not yet proven
+
+The new manager offers optional Auto update and manual Check for updates. Internal signed-package, replacement, restart and recovery checks have passed. **Production GitHub release-to-release updating remains unproven until a real rollout.** Install the first updater-enabled release manually; players do not handle signing keys.
 
 ## Editor and Launcher
 
-The **PTTR Forge Editor** and **PTTR Forge Launcher** are unreleased. Neither is required to use the Mod Pack.
-
-By **PDG_Geezer**. Third-party acknowledgements and dependency licences accompany each release.
+PTTR Forge Editor and PTTR Forge Launcher remain unreleased and are not needed for the Mod Pack. Third-party notices and dependency licences accompany the release downloads.
